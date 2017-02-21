@@ -14,4 +14,6 @@ Contributors adding/editing unclaimed businesses
 
 Businesses claiming existing entries
 
-Moderators ensuring quality of the directory 
+## Issues
+
+https://github.com/abstratt/cloudfier-sustainable-jersey/labels/green-business-directory
